@@ -211,6 +211,27 @@ body {
     background-color: var(--bg-lightest);
     color: var(--accent-color);
 }
+.project-imagekonan1,  .project-image {
+    width: 50%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+.project-imagekonan2 {
+width: 50%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+.project-imagegestion {
+    width: 50%;
+    height: 50%;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    object-fit: cover;
+}
 
 /* Glassmorphism Classes */
 .glass-panel {
